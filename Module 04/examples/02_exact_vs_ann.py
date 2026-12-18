@@ -59,23 +59,34 @@ def main() -> None:
         k = 10
 
         flat, fb, fq, flat_ids = bench(lambda: faiss.IndexFlatIP(dim), vectors, queries, k)
-        nlist = max(1, int(4 * n**0.5))
+        # nlist chosen conservatively for small corpora; default nprobe=1 explains
+        # the low recall — that IS the lesson (ANN parameters must be tuned, not defaults).
+        nlist = max(1, min(64, int(4 * n**0.5)))
         ivf, ib, iq, ivf_ids = bench(
             lambda: faiss.IndexIVFFlat(faiss.IndexFlatIP(dim), dim, nlist),
             vectors, queries, k,
         )
-
+        # a properly tuned probe count for comparison
+        ivf.nprobe = max(1, nlist // 4)
+        t0 = time.perf_counter()
+        _, ivf_ids_tuned = ivf.search(queries, k)
+        iq_tuned = (time.perf_counter() - t0) * 1000 / len(queries)
         recall = np.mean([
+            len(set(ivf_ids_tuned[i]) & set(flat_ids[i])) / k for i in range(len(queries))
+        ])
+        recall_default = np.mean([
             len(set(ivf_ids[i]) & set(flat_ids[i])) / k for i in range(len(queries))
         ])
 
         print(f"\ncorpus n={n:>6,} dim={dim} k={k} (IVF nlist={nlist})")
         print(f"  flat : build {fb:>8.1f}ms | query {fq:>7.3f}ms/doc | exact")
-        print(f"  IVF  : build {ib:>8.1f}ms | query {iq:>7.3f}ms/doc | recall@{k} vs flat = {recall:.3f}")
+        print(f"  IVF(nprobe=1)    : build {ib:>8.1f}ms | query {iq:>7.3f}ms/doc | recall@{k} = {recall_default:.3f}")
+        print(f"  IVF(nprobe={ivf.nprobe:<4}): build {ib:>8.1f}ms | query {iq_tuned:>7.3f}ms/doc | recall@{k} = {recall:.3f}")
 
     print("\nReading the numbers honestly:")
     print("- At n=1k the exact index wins on every axis — ANN is for scale, not small corpora.")
-    print("- At n=20k IVF's recall<1.0 is the price of speed; tune nlist/nprobe to trade them.")
+    print("- IVF with default nprobe=1 has terrible recall: ANN parameters MUST be tuned.")
+    print("  Raising nprobe buys recall back at latency cost — the core ANN dial.")
     print("- IVF must be trained (clustering) — that's part of its build time.")
     print("- These numbers are THIS machine's; rerun before quoting them anywhere.")
 
