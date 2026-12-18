@@ -94,7 +94,7 @@ class TestTenantIsolation:
         import inspect
 
         params = inspect.signature(service.retrieve).parameters
-        assert set(params) == {"self", "query", "principal", "top_k"}  # no filters/kwargs entry point
+        assert set(params) == {"query", "principal", "top_k"}  # no filters/kwargs entry point
 
 
 class TestRequestIsolation:
