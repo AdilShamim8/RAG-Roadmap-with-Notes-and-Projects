@@ -1848,3 +1848,10 @@ TUTORIALS:
 │  5. Production = combination of techniques, not one alone      │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/01_query_transformations.py.
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
