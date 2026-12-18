@@ -2212,3 +2212,8 @@ OPEN SOURCE PROJECTS TO STAR:
 
 Alongside this README (the overview), this module now ships: notes.md, quiz.md + projects/06-production-capstone/ (FastAPI service with tests).
 Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
+
+### Quick answers
+- Full deep dive: `notes.md` in this module.
+- Runnable code: `examples/` (no API key needed).
+- Self-check: `quiz.md` (pass: 8/10).
