@@ -2069,3 +2069,10 @@ EVALUATION:
 │  5. Different query types may need different strategies        │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/01_retrieval_strategies.py.
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
