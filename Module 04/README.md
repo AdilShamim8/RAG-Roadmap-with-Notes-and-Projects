@@ -1972,3 +1972,6 @@ See `notes.md` §failure-modes table and `docs/troubleshooting/README.md` for sy
 
 ### Further reading
 Verified papers in docs/research-library.md and book guides in docs/book-guides/.
+
+### Before this module
+Module 04 assumes the previous module's quiz passed (8/10). See resources/module-quizzes.md.
