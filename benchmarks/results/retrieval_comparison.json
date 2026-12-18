@@ -1,0 +1,77 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "machine": "x86_64"
+  },
+  "embedder": "HashEmbedder(256) \u2014 lexical baseline, honestly labeled",
+  "dataset": "rag-roadmap-core v1.0.0 (50 questions)",
+  "results": {
+    "bm25": {
+      "precision@1": 0.8,
+      "precision@5": 0.196,
+      "recall@1": 0.77,
+      "recall@5": 0.92,
+      "hit_rate@1": 0.8,
+      "hit_rate@5": 0.92,
+      "mrr": 0.8517,
+      "map": 0.8517,
+      "ndcg@5": 0.8691,
+      "latency_ms": 0.306,
+      "failures": 4
+    },
+    "dense": {
+      "precision@1": 0.4,
+      "precision@5": 0.136,
+      "recall@1": 0.39,
+      "recall@5": 0.66,
+      "hit_rate@1": 0.4,
+      "hit_rate@5": 0.66,
+      "mrr": 0.497,
+      "map": 0.4937,
+      "ndcg@5": 0.5359,
+      "latency_ms": 0.12,
+      "failures": 17
+    },
+    "hybrid": {
+      "precision@1": 0.58,
+      "precision@5": 0.172,
+      "recall@1": 0.57,
+      "recall@5": 0.81,
+      "hit_rate@1": 0.58,
+      "hit_rate@5": 0.82,
+      "mrr": 0.68,
+      "map": 0.6757,
+      "ndcg@5": 0.7116,
+      "latency_ms": 0.434,
+      "failures": 9
+    },
+    "hybrid_rerank": {
+      "precision@1": 0.64,
+      "precision@5": 0.192,
+      "recall@1": 0.62,
+      "recall@5": 0.9,
+      "hit_rate@1": 0.64,
+      "hit_rate@5": 0.9,
+      "mrr": 0.7447,
+      "map": 0.743,
+      "ndcg@5": 0.7833,
+      "latency_ms": 0.669,
+      "failures": 5
+    },
+    "mmr": {
+      "precision@1": 0.4,
+      "precision@5": 0.124,
+      "recall@1": 0.39,
+      "recall@5": 0.59,
+      "hit_rate@1": 0.4,
+      "hit_rate@5": 0.6,
+      "mrr": 0.4767,
+      "map": 0.4683,
+      "ndcg@5": 0.5014,
+      "latency_ms": 1.572,
+      "failures": 20
+    }
+  },
+  "caveat": "HashEmbedder is lexical; 'dense' rows are a baseline, not neural quality. Rerun with [local] sentence-transformers for semantic numbers."
+}
