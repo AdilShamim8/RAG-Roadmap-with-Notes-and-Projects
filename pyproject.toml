@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-engineering"
+version = "0.1.0"
+description = "Reusable RAG engineering primitives for the RAG Roadmap curriculum: chunking, indexing, retrieval, evaluation and security."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Adil Shamim" }]
+keywords = ["rag", "retrieval", "search", "embeddings", "llm", "evaluation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# Minimal default install: everything in the learning path runs on these alone.
+dependencies = [
+    "numpy>=1.26",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+# API service (capstone)
+api = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "httpx>=0.26",
+]
+# Approximate nearest neighbour experiments
+faiss = ["faiss-cpu>=1.8"]
+# Local neural embeddings (quality retrieval)
+local = ["sentence-transformers>=2.6"]
+# Optional hosted vector store
+qdrant = ["qdrant-client>=1.8"]
+# Optional evaluation adapter (pinned to a supported API line)
+ragas = ["ragas==0.2.*", "datasets>=2.18"]
+# Development
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+    "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects"
+Issues = "https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
