@@ -2205,3 +2205,10 @@ OPEN SOURCE PROJECTS TO STAR:
 > The world needs more AI engineers who think clearly, build carefully, and ship reliably.
 >
 > **That's you.**
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, quiz.md + projects/06-production-capstone/ (FastAPI service with tests).
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
