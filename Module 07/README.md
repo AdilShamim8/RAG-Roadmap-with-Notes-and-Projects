@@ -2020,3 +2020,10 @@ TUTORIALS:
 │  5. Measure improvement before keeping any pattern             │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/ (graph RAG, multimodal).
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
