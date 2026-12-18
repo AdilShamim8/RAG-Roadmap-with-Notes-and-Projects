@@ -1804,3 +1804,8 @@ EXAMPLES:
 
 Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/01_bounded_agentic_rag.py.
 Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
+
+### Quick answers
+- Full deep dive: `notes.md` in this module.
+- Runnable code: `examples/` (no API key needed).
+- Self-check: `quiz.md` (pass: 8/10).
