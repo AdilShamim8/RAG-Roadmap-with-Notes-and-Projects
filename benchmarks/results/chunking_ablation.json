@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "machine": "x86_64"
+  },
+  "embedder": "HashEmbedder(256) lexical baseline",
+  "results": [
+    {
+      "size": 128,
+      "overlap": 0,
+      "chunks": 134,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.73,
+      "build_ms": 37.3
+    },
+    {
+      "size": 256,
+      "overlap": 0,
+      "chunks": 56,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.515,
+      "build_ms": 26.5
+    },
+    {
+      "size": 256,
+      "overlap": 64,
+      "chunks": 56,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.531,
+      "build_ms": 27.3
+    },
+    {
+      "size": 512,
+      "overlap": 64,
+      "chunks": 33,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.414,
+      "build_ms": 21.4
+    },
+    {
+      "size": 1024,
+      "overlap": 128,
+      "chunks": 24,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.363,
+      "build_ms": 18.8
+    }
+  ]
+}
