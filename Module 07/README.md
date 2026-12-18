@@ -2035,3 +2035,6 @@ Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
 
 ### Failure quick-reference
 See `notes.md` §failure-modes table and `docs/troubleshooting/README.md` for symptom→cause→probe mappings.
+
+### Further reading
+Verified papers in docs/research-library.md and book guides in docs/book-guides/.
