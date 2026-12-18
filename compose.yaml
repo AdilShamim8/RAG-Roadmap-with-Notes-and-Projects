@@ -1,0 +1,33 @@
+services:
+  rag-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rag-engineering-capstone:latest
+    container_name: rag-capstone-api
+    ports:
+      - "${RAG_PORT:-8000}:8000"
+    environment:
+      RAG_LOG_LEVEL: ${RAG_LOG_LEVEL:-INFO}
+      RAG_DATA_DIR: /app/data
+      # Demo-grade tenant tokens — replace via a real secret manager for anything beyond local demos.
+      RAG_DEMO_TOKEN_TENANT_A: ${RAG_DEMO_TOKEN_TENANT_A:-tenant-a-token}
+      RAG_DEMO_TOKEN_TENANT_B: ${RAG_DEMO_TOKEN_TENANT_B:-tenant-b-token}
+    volumes:
+      - rag-data:/app/data
+    restart: unless-stopped
+    # Bounded resources: a teaching service should not be able to exhaust its host.
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1g
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status==200 else 1)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  rag-data:
