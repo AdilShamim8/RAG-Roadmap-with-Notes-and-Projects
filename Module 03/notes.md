@@ -84,3 +84,6 @@ Embeddings are pure functions of (model, text) — so caching is safe and the wi
 - Karpukhin et al. (2020). *Dense Passage Retrieval*. https://arxiv.org/abs/2004.04906 — the DPR training recipe (positives + hard negatives).
 - Alammar, J. & Grootendorst, M. *Hands-On Large Language Models* (O'Reilly), ch. 2 & 10 — see `docs/book-guides/hands-on-llms.md`.
 - MTEB leaderboard (retrieval tasks): https://github.com/embeddings-benchmark/mteb
+
+## Optional advanced lab
+Fine-tune a small embedder on licensed retrieval data with distinct train/val/test splits; keep hard negatives; report on the held-out set only.
