@@ -19,3 +19,5 @@ Benchmarks: BEIR https://github.com/beir-cellar/beir | MTEB https://github.com/e
 Security: OWASP GenAI https://genai.owasp.org/
 
 Seminal research vs current practice: papers established the mechanisms (trained retrievers, reflection tokens, corrective loops); current practice often substitutes prompting for training — our modules keep that distinction explicit.
+
+All links verified reachable December 2026 (automated check during the audit).
