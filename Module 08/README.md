@@ -1797,3 +1797,10 @@ EXAMPLES:
 │  6. Test failure modes, not just happy paths                   │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/01_bounded_agentic_rag.py.
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
