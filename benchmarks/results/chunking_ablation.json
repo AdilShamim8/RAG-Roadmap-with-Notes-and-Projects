@@ -10,46 +10,46 @@
       "size": 128,
       "overlap": 0,
       "chunks": 134,
-      "recall@5": 0.0,
-      "mrr": 0.0,
-      "latency_ms": 0.73,
-      "build_ms": 37.3
+      "recall@5": 0.37,
+      "mrr": 0.289,
+      "latency_ms": 0.322,
+      "build_ms": 16.8
     },
     {
       "size": 256,
       "overlap": 0,
       "chunks": 56,
-      "recall@5": 0.0,
-      "mrr": 0.0,
-      "latency_ms": 0.515,
-      "build_ms": 26.5
+      "recall@5": 0.79,
+      "mrr": 0.639,
+      "latency_ms": 0.475,
+      "build_ms": 24.4
     },
     {
       "size": 256,
       "overlap": 64,
       "chunks": 56,
-      "recall@5": 0.0,
-      "mrr": 0.0,
-      "latency_ms": 0.531,
-      "build_ms": 27.3
+      "recall@5": 0.79,
+      "mrr": 0.639,
+      "latency_ms": 0.474,
+      "build_ms": 24.4
     },
     {
       "size": 512,
       "overlap": 64,
-      "chunks": 33,
-      "recall@5": 0.0,
-      "mrr": 0.0,
-      "latency_ms": 0.414,
-      "build_ms": 21.4
+      "chunks": 50,
+      "recall@5": 0.81,
+      "mrr": 0.68,
+      "latency_ms": 0.493,
+      "build_ms": 25.3
     },
     {
       "size": 1024,
       "overlap": 128,
-      "chunks": 24,
-      "recall@5": 0.0,
-      "mrr": 0.0,
-      "latency_ms": 0.363,
-      "build_ms": 18.8
+      "chunks": 50,
+      "recall@5": 0.81,
+      "mrr": 0.68,
+      "latency_ms": 0.491,
+      "build_ms": 25.2
     }
   ]
 }

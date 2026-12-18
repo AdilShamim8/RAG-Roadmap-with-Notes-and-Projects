@@ -10,15 +10,13 @@ from rag_engineering.chunking import chunk_document
 from rag_engineering.schemas import Chunk, DocumentMetadata
 
 def rebuild_corpus(size: int, overlap: int) -> list[Chunk]:
-    by_doc: dict[str, list[str]] = {}
-    for c in load_corpus():
-        by_doc.setdefault(c.document_id, []).append(c.content)
+    """Re-chunk each labeled passage; pieces KEEP the original chunk id so the
+    dataset's qrels still match (measures granularity's effect on retrieval)."""
     chunks, i = [], 0
-    for doc_id, parts in by_doc.items():
-        text = "\n\n".join(parts)
-        meta = DocumentMetadata(source=f"abl/{doc_id}", tenant="public")
-        for piece in chunk_document(text, strategy="recursive", size=size, overlap=overlap):
-            chunks.append(Chunk(id=f"abl-{size}-{overlap}-{i}", document_id=doc_id, content=piece, index=i, metadata=meta))
+    for c in load_corpus():
+        meta = c.metadata
+        for piece in chunk_document(c.content, strategy="recursive", size=size, overlap=overlap):
+            chunks.append(Chunk(id=c.id, document_id=c.document_id, content=piece, index=i, metadata=meta))
             i += 1
     return chunks
 
