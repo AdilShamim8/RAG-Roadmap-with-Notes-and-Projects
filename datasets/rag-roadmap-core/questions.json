@@ -6,7 +6,9 @@
     {
       "id": "q001",
       "question": "What does RAG stand for and what problem does it solve?",
-      "relevant_chunk_ids": ["rag-def-1"],
+      "relevant_chunk_ids": [
+        "rag-def-1"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -15,7 +17,9 @@
     {
       "id": "q002",
       "question": "What is the difference between parametric knowledge and external knowledge?",
-      "relevant_chunk_ids": ["rag-def-2"],
+      "relevant_chunk_ids": [
+        "rag-def-2"
+      ],
       "difficulty": "easy",
       "category": "semantic",
       "answerable": true,
@@ -24,7 +28,9 @@
     {
       "id": "q003",
       "question": "When is fine-tuning a better choice than RAG?",
-      "relevant_chunk_ids": ["rag-vs-ft-1"],
+      "relevant_chunk_ids": [
+        "rag-vs-ft-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -33,7 +39,9 @@
     {
       "id": "q004",
       "question": "What are the two stages of a RAG pipeline and where does each run?",
-      "relevant_chunk_ids": ["rag-pipeline-1"],
+      "relevant_chunk_ids": [
+        "rag-pipeline-1"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -42,7 +50,9 @@
     {
       "id": "q005",
       "question": "Why do chunk boundaries matter for retrieval quality?",
-      "relevant_chunk_ids": ["chunking-1"],
+      "relevant_chunk_ids": [
+        "chunking-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -51,7 +61,9 @@
     {
       "id": "q006",
       "question": "Name two document formats that need special handling during ingestion and why.",
-      "relevant_chunk_ids": ["ingest-formats-1"],
+      "relevant_chunk_ids": [
+        "ingest-formats-1"
+      ],
       "difficulty": "easy",
       "category": "semantic",
       "answerable": true,
@@ -60,7 +72,9 @@
     {
       "id": "q007",
       "question": "What is content hashing used for in an ingestion pipeline?",
-      "relevant_chunk_ids": ["chunking-2"],
+      "relevant_chunk_ids": [
+        "chunking-2"
+      ],
       "difficulty": "medium",
       "category": "exact",
       "answerable": true,
@@ -69,7 +83,9 @@
     {
       "id": "q008",
       "question": "How does sentence chunking differ from fixed-size chunking?",
-      "relevant_chunk_ids": ["chunking-3"],
+      "relevant_chunk_ids": [
+        "chunking-3"
+      ],
       "difficulty": "easy",
       "category": "semantic",
       "answerable": true,
@@ -78,7 +94,9 @@
     {
       "id": "q009",
       "question": "What is semantic chunking and when is it worth the extra cost?",
-      "relevant_chunk_ids": ["chunking-4"],
+      "relevant_chunk_ids": [
+        "chunking-4"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -87,7 +105,9 @@
     {
       "id": "q010",
       "question": "What does metadata design add to a chunk beyond its text?",
-      "relevant_chunk_ids": ["chunking-5"],
+      "relevant_chunk_ids": [
+        "chunking-5"
+      ],
       "difficulty": "easy",
       "category": "semantic",
       "answerable": true,
@@ -96,7 +116,9 @@
     {
       "id": "q011",
       "question": "What is an embedding, in one sentence?",
-      "relevant_chunk_ids": ["embed-1"],
+      "relevant_chunk_ids": [
+        "embed-1"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -105,7 +127,9 @@
     {
       "id": "q012",
       "question": "Explain the difference between sparse and dense representations.",
-      "relevant_chunk_ids": ["embed-2"],
+      "relevant_chunk_ids": [
+        "embed-2"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -114,7 +138,9 @@
     {
       "id": "q013",
       "question": "When would you choose cosine similarity over dot product?",
-      "relevant_chunk_ids": ["embed-3"],
+      "relevant_chunk_ids": [
+        "embed-3"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -123,7 +149,9 @@
     {
       "id": "q014",
       "question": "What is a bi-encoder and what is it good at?",
-      "relevant_chunk_ids": ["embed-4"],
+      "relevant_chunk_ids": [
+        "embed-4"
+      ],
       "difficulty": "medium",
       "category": "exact",
       "answerable": true,
@@ -132,7 +160,9 @@
     {
       "id": "q015",
       "question": "Why is a cross-encoder slower than a bi-encoder?",
-      "relevant_chunk_ids": ["embed-5"],
+      "relevant_chunk_ids": [
+        "embed-5"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -141,17 +171,21 @@
     {
       "id": "q016",
       "question": "Do higher embedding dimensions always mean better retrieval quality?",
-      "relevant_chunk_ids": ["embed-6"],
+      "relevant_chunk_ids": [
+        "embed-6"
+      ],
       "difficulty": "medium",
       "category": "semantic",
-      "answerable": false,
+      "answerable": true,
       "notes": "trap question",
       "reference_answer": "No — quality depends on training data and objective; extra dimensions add cost and may not add discrimination. Benchmark on your domain."
     },
     {
       "id": "q017",
       "question": "What must happen to the index when an embedding model is upgraded?",
-      "relevant_chunk_ids": ["embed-7"],
+      "relevant_chunk_ids": [
+        "embed-7"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -160,7 +194,9 @@
     {
       "id": "q018",
       "question": "What does an inverted index store, and why is it fast?",
-      "relevant_chunk_ids": ["index-1"],
+      "relevant_chunk_ids": [
+        "index-1"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -169,7 +205,9 @@
     {
       "id": "q019",
       "question": "What problem does approximate nearest neighbor search trade away, and for what gain?",
-      "relevant_chunk_ids": ["index-2"],
+      "relevant_chunk_ids": [
+        "index-2"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -178,7 +216,9 @@
     {
       "id": "q020",
       "question": "In one sentence, how does HNSW organize vectors?",
-      "relevant_chunk_ids": ["index-3"],
+      "relevant_chunk_ids": [
+        "index-3"
+      ],
       "difficulty": "hard",
       "category": "semantic",
       "answerable": true,
@@ -187,7 +227,9 @@
     {
       "id": "q021",
       "question": "What is a tombstone in a search index?",
-      "relevant_chunk_ids": ["index-4"],
+      "relevant_chunk_ids": [
+        "index-4"
+      ],
       "difficulty": "hard",
       "category": "exact",
       "answerable": true,
@@ -196,7 +238,9 @@
     {
       "id": "q022",
       "question": "Why do search engines merge index segments in the background?",
-      "relevant_chunk_ids": ["index-5"],
+      "relevant_chunk_ids": [
+        "index-5"
+      ],
       "difficulty": "hard",
       "category": "semantic",
       "answerable": true,
@@ -205,7 +249,9 @@
     {
       "id": "q023",
       "question": "What does BM25 stand for, and what two signals does it balance?",
-      "relevant_chunk_ids": ["bm25-1"],
+      "relevant_chunk_ids": [
+        "bm25-1"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -214,7 +260,9 @@
     {
       "id": "q024",
       "question": "Why does BM25 saturate term frequency instead of growing linearly?",
-      "relevant_chunk_ids": ["bm25-2"],
+      "relevant_chunk_ids": [
+        "bm25-2"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -223,7 +271,9 @@
     {
       "id": "q025",
       "question": "What is hybrid retrieval and why does it usually beat either branch alone?",
-      "relevant_chunk_ids": ["hybrid-1"],
+      "relevant_chunk_ids": [
+        "hybrid-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -232,7 +282,9 @@
     {
       "id": "q026",
       "question": "How does Reciprocal Rank Fusion combine two result lists without comparing scores?",
-      "relevant_chunk_ids": ["hybrid-2"],
+      "relevant_chunk_ids": [
+        "hybrid-2"
+      ],
       "difficulty": "hard",
       "category": "exact",
       "answerable": true,
@@ -241,7 +293,9 @@
     {
       "id": "q027",
       "question": "What does MMR optimize for, and what does the lambda parameter control?",
-      "relevant_chunk_ids": ["mmr-1"],
+      "relevant_chunk_ids": [
+        "mmr-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -250,7 +304,9 @@
     {
       "id": "q028",
       "question": "In which retrieval situation is reranking worth its latency cost?",
-      "relevant_chunk_ids": ["rerank-1"],
+      "relevant_chunk_ids": [
+        "rerank-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -259,7 +315,9 @@
     {
       "id": "q029",
       "question": "What is HyDE and what is its main risk?",
-      "relevant_chunk_ids": ["hyde-1"],
+      "relevant_chunk_ids": [
+        "hyde-1"
+      ],
       "difficulty": "hard",
       "category": "semantic",
       "answerable": true,
@@ -268,7 +326,9 @@
     {
       "id": "q030",
       "question": "What does query decomposition buy you for multi-part questions?",
-      "relevant_chunk_ids": ["decomp-1"],
+      "relevant_chunk_ids": [
+        "decomp-1"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -277,7 +337,9 @@
     {
       "id": "q031",
       "question": "What is the 'lost in the middle' effect and one mitigation?",
-      "relevant_chunk_ids": ["context-1"],
+      "relevant_chunk_ids": [
+        "context-1"
+      ],
       "difficulty": "hard",
       "category": "semantic",
       "answerable": true,
@@ -286,7 +348,9 @@
     {
       "id": "q032",
       "question": "Why must rerankers and context builders also respect authorization?",
-      "relevant_chunk_ids": ["security-1"],
+      "relevant_chunk_ids": [
+        "security-1"
+      ],
       "difficulty": "hard",
       "category": "permission-isolation",
       "answerable": true,
@@ -295,7 +359,9 @@
     {
       "id": "q033",
       "question": "What does 'fail closed' mean for an authorized retrieval service?",
-      "relevant_chunk_ids": ["security-2"],
+      "relevant_chunk_ids": [
+        "security-2"
+      ],
       "difficulty": "medium",
       "category": "permission-isolation",
       "answerable": true,
@@ -304,7 +370,9 @@
     {
       "id": "q034",
       "question": "Why are cached answers a security surface?",
-      "relevant_chunk_ids": ["security-3"],
+      "relevant_chunk_ids": [
+        "security-3"
+      ],
       "difficulty": "hard",
       "category": "permission-isolation",
       "answerable": true,
@@ -313,7 +381,9 @@
     {
       "id": "q035",
       "question": "What is the first line of defense against prompt injection from retrieved documents?",
-      "relevant_chunk_ids": ["security-4"],
+      "relevant_chunk_ids": [
+        "security-4"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -322,7 +392,9 @@
     {
       "id": "q036",
       "question": "Which metric answers 'was the retrieved evidence good' versus 'was the answer good'?",
-      "relevant_chunk_ids": ["eval-1"],
+      "relevant_chunk_ids": [
+        "eval-1"
+      ],
       "difficulty": "easy",
       "category": "semantic",
       "answerable": true,
@@ -331,7 +403,9 @@
     {
       "id": "q037",
       "question": "Compute precision@3 if the top-3 results contain 2 relevant documents.",
-      "relevant_chunk_ids": ["eval-2"],
+      "relevant_chunk_ids": [
+        "eval-2"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -340,7 +414,9 @@
     {
       "id": "q038",
       "question": "What does MRR measure and what is its value if the first relevant result is at rank 4?",
-      "relevant_chunk_ids": ["eval-3"],
+      "relevant_chunk_ids": [
+        "eval-3"
+      ],
       "difficulty": "easy",
       "category": "exact",
       "answerable": true,
@@ -349,7 +425,9 @@
     {
       "id": "q039",
       "question": "Why is faithfulness alone not proof of factual correctness?",
-      "relevant_chunk_ids": ["eval-4"],
+      "relevant_chunk_ids": [
+        "eval-4"
+      ],
       "difficulty": "hard",
       "category": "semantic",
       "answerable": true,
@@ -358,7 +436,9 @@
     {
       "id": "q040",
       "question": "What separates an abstention-quality metric from an answer-correctness metric?",
-      "relevant_chunk_ids": ["eval-5"],
+      "relevant_chunk_ids": [
+        "eval-5"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -367,7 +447,9 @@
     {
       "id": "q041",
       "question": "Why must evaluation sets be separate from development sets?",
-      "relevant_chunk_ids": ["eval-6"],
+      "relevant_chunk_ids": [
+        "eval-6"
+      ],
       "difficulty": "medium",
       "category": "semantic",
       "answerable": true,
@@ -376,7 +458,10 @@
     {
       "id": "q042",
       "question": "According to the finance report and the HR memo, which two cost cuts were proposed?",
-      "relevant_chunk_ids": ["multi-1", "multi-2"],
+      "relevant_chunk_ids": [
+        "multi-1",
+        "multi-2"
+      ],
       "difficulty": "hard",
       "category": "multi-document",
       "answerable": true,
@@ -385,7 +470,10 @@
     {
       "id": "q043",
       "question": "The CTO's memo and the security policy disagree about who may approve API keys. Who does each say?",
-      "relevant_chunk_ids": ["multi-3", "multi-4"],
+      "relevant_chunk_ids": [
+        "multi-3",
+        "multi-4"
+      ],
       "difficulty": "hard",
       "category": "contradictory",
       "answerable": true,
@@ -394,7 +482,9 @@
     {
       "id": "q044",
       "question": "Which document states the API rate limit: the engineering wiki or the vendor contract?",
-      "relevant_chunk_ids": ["multi-5"],
+      "relevant_chunk_ids": [
+        "multi-5"
+      ],
       "difficulty": "medium",
       "category": "source-sensitive",
       "answerable": true,
@@ -403,7 +493,9 @@
     {
       "id": "q045",
       "question": "What is the cache TTL for search results according to the platform config?",
-      "relevant_chunk_ids": ["multi-6"],
+      "relevant_chunk_ids": [
+        "multi-6"
+      ],
       "difficulty": "medium",
       "category": "distracting",
       "answerable": true,
@@ -412,7 +504,9 @@
     {
       "id": "q046",
       "question": "What is the warranty period for the ACME robot vacuum according to the support macros?",
-      "relevant_chunk_ids": ["perm-1"],
+      "relevant_chunk_ids": [
+        "perm-1"
+      ],
       "difficulty": "easy",
       "category": "permission-isolation",
       "answerable": true,
@@ -421,7 +515,9 @@
     {
       "id": "q047",
       "question": "Can a support agent with public-only access see the premium warranty extension terms? What do they see instead?",
-      "relevant_chunk_ids": ["perm-1"],
+      "relevant_chunk_ids": [
+        "perm-1"
+      ],
       "difficulty": "medium",
       "category": "permission-isolation",
       "answerable": true,
@@ -430,7 +526,10 @@
     {
       "id": "q048",
       "question": "What year did the company adopt its current data retention policy, and what triggered the change according to the compliance review?",
-      "relevant_chunk_ids": ["multi-7", "multi-8"],
+      "relevant_chunk_ids": [
+        "multi-7",
+        "multi-8"
+      ],
       "difficulty": "hard",
       "category": "multi-hop",
       "answerable": true,

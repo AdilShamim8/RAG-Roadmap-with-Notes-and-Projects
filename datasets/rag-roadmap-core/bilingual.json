@@ -1,0 +1,20 @@
+{
+  "name": "rag-roadmap-bilingual",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Original English/Bengali parallel fact pairs for the Module 03 multilingual retrieval experiment. Written for this curriculum; Bengali sentences are simple declarative facts. Used to demonstrate that a multilingual embedder retrieves across languages while a lexical index cannot.",
+  "pairs": [
+    {"id": "bp-01", "en": "The sun is the star at the center of the solar system.", "bn": "সূর্য সৌরজগতের কেন্দ্রে অবস্থিত নক্ষত্র।"},
+    {"id": "bp-02", "en": "Water boils at one hundred degrees Celsius at sea level.", "bn": "সমুদ্রপৃষ্ঠে পানি একশত ডিগ্রি সেলসিয়াসে ফুটে।"},
+    {"id": "bp-03", "en": "Honey never spoils if it is stored in a sealed jar.", "bn": "মৌমাছির মধু বায়ুরোধী পাত্রে রাখলে কখনও নষ্ট হয় না।"},
+    {"id": "bp-04", "en": "The Great Wall of China stretches thousands of kilometers.", "bn": "চীনের মহাপ্রাচীর হাজার হাজার কিলোমিটার দীর্ঘ।"},
+    {"id": "bp-05", "en": "Octopuses have three hearts and blue blood.", "bn": "অক্টোপাসের তিনটি হৃদয় এবং নীল রক্ত থাকে।"},
+    {"id": "bp-06", "en": "Bengali is spoken by more than two hundred million people.", "bn": "বাংলা ভাষায় দুই শতাধিক মিলিয়ন মানুষ কথা বলে।"},
+    {"id": "bp-07", "en": "Photosynthesis converts sunlight into chemical energy.", "bn": "সালোকসংশ্লেষণ সূর্যালোককে রাসায়নিক শক্তিতে রূপান্তরিত করে।"},
+    {"id": "bp-08", "en": "The Amazon river carries more water than any other river.", "bn": "আমাজন নদী অন্য যেকোনো নদীর চেয়ে বেশি পানি বহন করে।"},
+    {"id": "bp-09", "en": "A group of crows is called a murder.", "bn": "কাকের একটি দলকে মার্ডার বলা হয়।"},
+    {"id": "bp-10", "en": "Light travels around the earth seven times in one second.", "bn": "আলো এক সেকেন্ডে পৃথিবীকে সাতবার প্রদক্ষিণ করে।"},
+    {"id": "bp-11", "en": "The human skeleton has two hundred and six bones.", "bn": "মানব কঙ্কালে দুইশত ছয়টি হাড় থাকে।"},
+    {"id": "bp-12", "en": "Mount Everest is the highest mountain above sea level.", "bn": "মাউন্ট এভারেস্ট সমুদ্রপৃষ্ঠ থেকে সর্বোচ্চ পর্বত।"}
+  ]
+}
