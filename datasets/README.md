@@ -9,3 +9,6 @@
 - BEIR — https://github.com/beir-cellar/beir (check each sub-dataset's license)
 - MTEB — https://github.com/embeddings-benchmark/mteb
 Large or restricted datasets are never committed; download instructions only.
+
+## Integrity guarantees
+qrels ↔ corpus consistency, unanswerable-empty-qrels, category coverage, and unique ids are enforced by tests/test_datasets.py.
