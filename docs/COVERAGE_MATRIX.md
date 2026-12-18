@@ -103,3 +103,5 @@
 | Book reading guides ×4 + research library | — | MISSING | 4 O'Reilly books; papers | Absent | `docs/book-guides/` original guides + verified citations | Spot-check citations | COMPLETE |
 | Interview bank (100+ Q&A) + module quizzes | — | MISSING | — | Absent | `resources/` question bank + per-module quizzes | Count + duplication check | COMPLETE |
 | Git history / ownership / MIT license | LICENSE, history | COMPLETE | — | — | Preserved as-is | git log unchanged | COMPLETE |
+
+> Validation methods: pytest suites, runnable examples, recorded benchmarks, and link-integrity checks. GitHub Pages was NOT built (explicitly unverified).
