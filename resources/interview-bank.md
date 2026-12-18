@@ -121,3 +121,6 @@
 98. Tenant isolation test design? — Two tenants, restricted docs, concurrent queries, all branches checked.
 99. Is the demo service production-secure? — No; reference patterns only — see the hardening checklist.
 100. Where is the RAG-specific OWASP guidance? — https://genai.owasp.org/
+
+## How to use
+Cover the answer, answer aloud, then compare. Sections map to modules 01–10 in order.
