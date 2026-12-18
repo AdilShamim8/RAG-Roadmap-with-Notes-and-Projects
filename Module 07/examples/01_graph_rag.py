@@ -59,6 +59,10 @@ class MiniKnowledgeGraph:
     def objects_of(self, subject: str, relation: str) -> list[str]:
         return [o for r, o in self.by_subject.get(subject, []) if r == relation]
 
+    def reverse_objects_of(self, obj: str, relation: str) -> list[str]:
+        """Entities linked TO obj via relation (obj is the object, find subjects)."""
+        return [s for r, s in self.by_object.get(obj, []) if r == relation]
+
     def subjects_of(self, relation: str, obj: str) -> list[str]:
         return [s for r, s in self.by_object.get(obj, []) if r == relation]
 
@@ -96,10 +100,10 @@ def main() -> None:
     print("  hop 4: notes --published_in--> ???")
 
     # walk it step by step so the traversal is visible
-    step1 = kg.objects_of("ada", "collaborated_with")
-    step2 = kg.subjects_of("designed_by", "analytical_engine")  # engine fixed for clarity
-    step3 = kg.subjects_of("about_machine", "analytical_engine")
-    step4 = kg.objects_of("analytical_engine_notes", "published_in")
+    step1 = kg.subjects_of("collaborated_with", "ada")                # babbage -> ada (reverse)
+    step2 = kg.reverse_objects_of("charles_babbage", "designed_by")   # engine -> babbage
+    step3 = kg.subjects_of("about_machine", "analytical_engine")      # notes -> engine
+    step4 = kg.objects_of("analytical_engine_notes", "published_in")  # notes -> 1843
     print(f"\n  ada collaborated with:        {step1}")
     print(f"  who designed the engine:     {step2}")
     print(f"  notes about that machine:    {step3}")
