@@ -136,3 +136,7 @@ The repository is a **documentation skeleton**: well-written notes advertising a
 ---
 
 *Follow the implementation status of every finding in `docs/COVERAGE_MATRIX.md`.*
+
+## 6. Remediation status
+
+All findings F1–F15 remediated in this transformation (see CHANGELOG.md and docs/COVERAGE_MATRIX.md). F7 and F8 are enforced by regression tests (tests/test_security.py, tests/test_ingestion.py) and the capstone API suite.
