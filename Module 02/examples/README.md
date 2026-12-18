@@ -1,3 +1,4 @@
 # Module 02 Examples
-- `01_ingestion_pipeline.py` — idempotent ingestion: normalize, hash, dedup with provenance, updates, deletion sync.
-- `02_chunking_strategies.py` — measured chunking comparison (count, size, boundaries, tokens).
+- `01_ingestion_pipeline.py` — idempotent ingestion: dedup, updates, deletion sync, provenance.
+- `02_chunking_strategies.py` — measured chunking comparison.
+- `03_metadata_design.py` — provenance, versioning, and access tiers in one record.
