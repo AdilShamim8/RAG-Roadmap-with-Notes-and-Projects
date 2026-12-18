@@ -1767,3 +1767,10 @@ VISUALIZATION:
 │  Changing it = re-embedding everything. Choose wisely.        │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/ (3 scripts incl. EN/BN experiment).
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
