@@ -21,6 +21,13 @@ BOILERPLATE_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"^\s*page\s+\d+(\s*(of|/)\s*\d+)?\s*$", re.IGNORECASE),
 )
 
+# Minimal English stop-word list for overlap scoring and IR baselines.
+# Deliberately small: aggressive stop-word removal hurts queries like "to be or not to be".
+STOPWORDS = frozenset(
+    """a an and are as at be by for from has have he her his i in is it its of on or she
+    that the their them then there these they this to was were what which who will with you your""".split()
+)
+
 # Word characters: Latin letters/digits, plus Bengali and common other scripts.
 _WORD_RE = re.compile(r"[0-9A-Za-z\u00c0-\u024f\u0370-\u03ff\u0400-\u04ff\u0590-\u05ff\u0600-\u06ff\u0900-\u097f\u0980-\u09ff\u0e00-\u0e7f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+", re.UNICODE)
 
