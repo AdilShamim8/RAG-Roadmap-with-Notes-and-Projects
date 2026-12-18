@@ -20,3 +20,7 @@
 TLS everywhere; OIDC/JWT via a real IdP; secrets manager (never env for prod); rate limiting + WAF; audit log persistence; dependency and container scanning; pen testing; data residency review; retention and deletion workflows; monitoring/alerting on auth failures.
 
 Reference: OWASP Generative AI Security — https://genai.owasp.org/
+
+## Regression suites
+- tests/test_security.py — two tenants, concurrency, fail-closed
+- projects/06-production-capstone/tests/test_api.py — API-level isolation
