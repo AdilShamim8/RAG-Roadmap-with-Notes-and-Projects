@@ -39,3 +39,6 @@ Any change that touches ingestion, retrieval, authorization, or the API must res
 ## Attribution
 
 The security design follows the OWASP Generative AI Security guidance: https://genai.owasp.org/
+
+## Coordinated disclosure
+Please allow up to 90 days for a fix before public disclosure.
