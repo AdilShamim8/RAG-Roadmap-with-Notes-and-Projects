@@ -17,3 +17,8 @@
 
 ### Removed
 - Dead links, placeholder badges, unverified free-tier/version claims, references to nonexistent files.
+
+### Verified
+- All README/doc links resolve (automated check)
+- 200+ tests green across Python 3.12
+- Benchmarks recorded with environment
