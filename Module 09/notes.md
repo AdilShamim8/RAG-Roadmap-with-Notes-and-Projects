@@ -50,3 +50,6 @@ Tool-selection correctness, argument validity, task completion, steps, evidence 
 ## 10. References
 - Shankar, S. & Husain, H. *Evals for AI Engineers* (O'Reilly) — see `docs/book-guides/evals-for-ai-engineers.md`.
 - RAGAS docs: https://docs.ragas.io/ | BEIR: https://github.com/beir-cellar/beir | MTEB: https://github.com/embeddings-benchmark/mteb
+
+## RAGAS adapter (optional)
+With `pip install ".[ragas]"` the pinned 0.2.x API (EvaluationDataset/SingleTurnSample) can consume our dataset via a thin adapter; the from-scratch metrics remain the deterministic baseline. We never present faithfulness scores as proof of factual correctness.
