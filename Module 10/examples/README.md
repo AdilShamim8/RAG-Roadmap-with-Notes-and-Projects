@@ -1,2 +1,2 @@
 # Module 10 Examples
-The runnable artifact for this module is the capstone service: [projects/06-production-capstone](../../projects/06-production-capstone/) (FastAPI, Docker, tests). See Module 10 notes for the architecture walkthrough.
+- `01_capstone_walkthrough.py` — drive the capstone API in-process: tenants, abstention, fail-closed.
