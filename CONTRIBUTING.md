@@ -68,3 +68,6 @@ Be respectful and constructive. We are all here to learn retrieval engineering.
 ## License
 
 By contributing, you agree that your contributions are licensed under the MIT License (see `LICENSE`).
+
+## Dev loop
+`pytest -q` (root) and `pytest projects/06-production-capstone/tests -q` must both be green before push; CI runs the same.
