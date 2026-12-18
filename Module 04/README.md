@@ -1954,3 +1954,10 @@ TUTORIALS:
 │  6. Know your store's score direction (distance vs similarity) │
 └─────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🆕 Deep-dive materials added in this transformation
+
+Alongside this README (the overview), this module now ships: notes.md, exercises.md, quiz.md, examples/ (inverted index, exact vs ANN).
+Runners need no API key. See `docs/COVERAGE_MATRIX.md` for the audit trail.
